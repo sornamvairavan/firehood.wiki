@@ -1,0 +1,1 @@
+![DB Schema - Firehood](https://res.cloudinary.com/dikzc7kwd/image/upload/v1644941988/firehood-dbschema_zlpntc.png)
