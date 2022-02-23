@@ -1,1 +1,1 @@
-![DB Schema - Firehood](https://res.cloudinary.com/dikzc7kwd/image/upload/v1644941988/firehood-dbschema_zlpntc.png)
+![DB Schema - Firehood](https://res.cloudinary.com/dikzc7kwd/image/upload/v1645640863/DB_Schema_-_Firehood_folb87.png)
