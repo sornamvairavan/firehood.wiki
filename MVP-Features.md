@@ -10,6 +10,7 @@
 ## 3. Stock Detail
 - Logged in users can view the stock data in the form of a chart
 - Users can buy a stock through a form on the stock detail page and the stock would get added to their portfolio.
+- Users can sell a stock through a form on the stock detail page and the stock would get removed/updated in their portfolio.
 
 ## 4. Watchlist
 - Users can create a list in their watchlist and add stocks that they want to keep track of to the list.
@@ -34,4 +35,3 @@
 - Technologies used
 - Link to live site
 - Link to Wiki docs
-- Discussion of two features that show off technical abilities
