@@ -1,4 +1,4 @@
-Firehood - your way to "Financial Independence, Retire Early", is a [Robinhood](https://www.robinhood.com/) clone, which allows users to buy and sell stocks.
+Firehood - your way to "Financial Independence, Retire Early", is a [Robinhood](https://www.robinhood.com/) clone, which allows users to buy and sell NASDAQ-100 stocks.
 
 ## [Features List](https://github.com/sornamvairavan/firehood/wiki/MVP-Features)
 
