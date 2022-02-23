@@ -3,9 +3,9 @@
 
 `Login`: As a registered/unauthorized user, I want to be able to login to the website through a login form and see my portfolio holdings on login.
 
-`Demo user`: As an unregistered/unauthorized user, I would like an easy to find and clear button on the homepage, that allow me to visit the site as a guest without having to signup or login.
+`Demo user`: As an unregistered/unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in
 
-`Logout`: As a logged in user, I want to be able to log out through an easy to find log out button the navigation bar, and redirected to the homepage to keep my information secure.
+`Logout`: As a logged in user, I want to be able to log out through an easy to find log out button in the navigation bar, and redirected to the homepage to keep my information secure.
 
 
 ## Watchlists
@@ -24,11 +24,11 @@ As a logged in user...
 
 `Create`: I want to be able to buy a stock from the stock detail page and it will get added to my portfolio.
 
-`Read`: I want to be able to view my portfolio holdings along with the respective ticker, price and quantity, and also be able to see a chart of the movement in my portfolio holdings.
+`Read`: I want to be able to view my portfolio holdings on the right side, along with the respective ticker, price and number of shares held. On my portfolio page, I also want to be able to see a chart of the movement in my portfolio holdings for the previous days.
 
-`Update`: If I buy and sell stocks that I already hold, the stock holdings in my portfolio should get updated for every transaction. 
+`Update`: If I buy/sell shares of stocks that I already hold, the stock holdings in my portfolio should get updated for every transaction. 
 
-`Delete`: I want to be able to sell my stocks from the stock detail page and it will get removed from my portfolio.
+`Delete`: I want to be able to sell all my shares of a particular stock from the stock detail page and it will get removed from my portfolio.
 
 ## Transactions
 As a logged in user..
@@ -39,7 +39,7 @@ As a logged in user..
 ## Stock Detail
 As a logged in user..
 
-- I want to able to click on a stock, which would take me to the stock detail page which would display the stock movement chart.
+- I want to able to click on a stock, which would take me to the stock detail page, which would display the stock movement chart.
 - On this page, I want to be able to buy the stock, sell the stock and add the stock to a Watchlist.
 
 ## Stock Search
