@@ -29,9 +29,5 @@
 - Users will be able to view their list of buy and sell transactions.
 - Users' transaction table would be updated with every buy and sell.
 
-## 8. Production README
-- Brief explanation of what the app is and does.
-- How to start development environment
-- Technologies used
-- Link to live site
-- Link to Wiki docs
+## 8. News
+- Users will be able to view the latest current news.
